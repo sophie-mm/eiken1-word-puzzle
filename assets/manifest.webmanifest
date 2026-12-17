@@ -1,0 +1,29 @@
+{
+  "name": "英単語パズルタイピングゲーム",
+  "short_name": "英単語パズル",
+  "description": "英検1級の単語をプレビューで覚えて、6択のアルファベットボタンで空欄を埋める学習ゲーム",
+  "lang": "ja",
+  "start_url": "../index.html",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#fcd4d9",
+  "theme_color": "#0e7c72",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
